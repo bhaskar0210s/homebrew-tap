@@ -1,6 +1,6 @@
 cask "pounce" do
-  version "1.4.0"
-  sha256 "be89643e18c596c6bf06c7fef2a28b58bcd27f9cbc63551a5496c31600cdd4fa"
+  version "1.5.0"
+  sha256 "2156d958be4c4c3d5e11a0f109f0af927c58866e3f77c6709800caccf69c905e"
 
   url "https://github.com/bhaskar0210s/pounce/releases/download/v#{version}/Pounce.dmg"
   name "Pounce"
