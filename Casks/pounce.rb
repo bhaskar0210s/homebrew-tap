@@ -1,6 +1,6 @@
 cask "pounce" do
-  version "1.5.0"
-  sha256 "2156d958be4c4c3d5e11a0f109f0af927c58866e3f77c6709800caccf69c905e"
+  version "1.6.0"
+  sha256 "f08ce536a188099d70040910796f6910b08a9132e01e9703a4f50d333e35f759"
 
   url "https://github.com/bhaskar0210s/pounce/releases/download/v#{version}/Pounce.dmg"
   name "Pounce"
@@ -8,7 +8,7 @@ cask "pounce" do
   homepage "https://github.com/bhaskar0210s/pounce"
 
   depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  depends_on macos: :tahoe
 
   app "Pounce.app"
 
