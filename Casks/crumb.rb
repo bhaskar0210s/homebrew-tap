@@ -8,7 +8,7 @@ cask "crumb" do
   homepage "https://github.com/bhaskar0210s/crumb"
 
   depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  depends_on macos: :tahoe
 
   auto_updates true
 
