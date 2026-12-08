@@ -1,6 +1,6 @@
 cask "crumb" do
-  version "2.0.1"
-  sha256 "0c40b08e52f540d75dce0489dc7bc08d455d0dafdfca26d885518b8c9fb02822"
+  version "2.1.0"
+  sha256 "993d246b7faf688cfd23fdae4f886fe1527472375244bc2a1d7a024d2b479362"
 
   url "https://github.com/bhaskar0210s/crumb/releases/download/v#{version}/Crumb.dmg"
   name "Crumb"
