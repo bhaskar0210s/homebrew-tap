@@ -1,6 +1,6 @@
 cask "usageq" do
-  version "1.3.0"
-  sha256 "46e344102d507afae824aeb8e975c311e961cd915ae6b5864ec50826fccac748"
+  version "2.0.0"
+  sha256 "fa22f701685f97c5116582022b02a295469bfdc008c68643055faaa54e06e3cb"
 
   url "https://github.com/bhaskar0210s/UsageQ/releases/download/v#{version}/UsageQ.zip"
   name "Usage?"
