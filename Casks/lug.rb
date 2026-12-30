@@ -1,6 +1,6 @@
 cask "lug" do
-  version "1.0.0"
-  sha256 "8b5c7622ce78e2064e3f03aeb75557b23385f17bf64112e1875dafe5f2930497"
+  version "1.1.0"
+  sha256 "94e49da54504289606d323072dea154954c7ec0847f6c9cae41d208c909aa13f"
 
   url "https://github.com/bhaskar0210s/lug/releases/download/v#{version}/Lug.dmg"
   name "Lug"
