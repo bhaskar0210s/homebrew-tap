@@ -1,6 +1,6 @@
 cask "watcher" do
-  version "2.0.0"
-  sha256 "f2cc6f1ab65b7b6bb83f3d601df2406ec37a831357b26273434fa5c3da59ba46"
+  version "2.1.0"
+  sha256 "465cffee4da8e71dc9899eca2b7a22545b449d91898fa9a7cea9ef6f529c64b0"
 
   url "https://github.com/bhaskar0210s/watcher/releases/download/v#{version}/Watcher.zip"
   name "Watcher"
